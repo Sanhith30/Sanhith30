@@ -24,7 +24,7 @@
       <td width="70%">
         <h3> Professional Summary</h3>
         <p>I am an Undergraduate in Data Science with extensive practical experience in machine learning, data analytics, cloud computing, and full-stack AI systems. My expertise lies in implementing end-to-end data pipelines, predictive models, and cloud solutions. I specialize in working with large datasets, performing statistical analysis, and building production-ready NLP and machine learning systems.</p>
-        <p><b> Education:</b> BS in Computer Science | Saveetha School Of Engineering</p>
+        <p><b> Education:</b> B-Tech in Computer Science | Saveetha School Of Engineering</p>
       </td>
       <td width="30%" align="center">
         <img src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" alt="Coding GIF" width="100%" style="border-radius: 10px; border: 1px solid #00F7F7;"/>
