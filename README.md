@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7F7,100:7B42F6&height=250&section=header&text=Thikkavarapu%20Sanhith&fontSize=50&fontAlignY=35&animation=twinkling&fontColor=ffffff&desc=Data%20Scientist%20%7C%20ML%20Engineer%20%7C%20AI%20Solutions%20Architect&descAlignY=55&descSize=20" width="100%" />
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F7F7&center=true&vCenter=true&width=800&lines=BS+in+Computer+Science+@+Saveetha+School+of+Engineering;Building+End-to-End+NLP+%26+Transformer+Pipelines;Architecting+Scalable+Machine+Learning+Systems;Transforming+Big+Data+into+Actionable+Business+Intelligence" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F7F7&center=true&vCenter=true&width=800&lines=B-tech+in+Computer+Science+@+Saveetha+School+of+Engineering;Building+End-to-End+NLP+%26+Transformer+Pipelines;Architecting+Scalable+Machine+Learning+Systems;Transforming+Big+Data+into+Actionable+Business+Intelligence" alt="Typing SVG" />
   </a>
 </div>
 
